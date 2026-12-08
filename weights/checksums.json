@@ -1,0 +1,6 @@
+{
+  "B_weights.pt": "f5d1857f87b8c9cce11efc288e65b2ad20d5ff7b7dab7f40a60fba206036bdfa",
+  "classifier.npz": "89d9770fb4429bf90c908a05bd0b2f18fa9c4a83ff200f07da3badf880dd3581",
+  "gain.json": "d2ac6712d032c4dfcbe381d99f5d70247a93b7c01baff29055c0a3e14e019cb7",
+  "generator.pt": "8879c65f77d0ec7d2aa12aef3342aeeaa522bf94866b99354749e5b110c8224e"
+}
